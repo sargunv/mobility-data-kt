@@ -1,5 +1,5 @@
 # https://mise.jdx.dev
-min_version = "2026.11.8"
+min_version = "2026.11.14"
 
 [settings]
 experimental = true
@@ -18,9 +18,9 @@ lockfile_platforms = [
 postinstall = ["hk install --mise"]
 
 [tools]
-"core:java" = "zulu-25.38.109.0"
-"aqua:dprint/dprint" = "0.64.3"
-"aqua:jdx/hk" = "2.12.0"
+"core:java" = "zulu-25.38.201.0"
+"aqua:dprint/dprint" = "0.65.0"
+"aqua:jdx/hk" = "2.14.0"
 "aqua:jdx/jactionlint" = "2.6.0"
 "core:python" = "3.15.2"
 "aqua:git-lfs/git-lfs" = "3.8.1"
@@ -28,10 +28,10 @@ postinstall = ["hk install --mise"]
 # For tooling outside Gradle (also provides npm for the npm: backend below);
 # Kotlin/JS brings its own Node via Gradle.
 "core:node" = "26.13.1"
-"npm:actions-up" = "2.0.0"
+"npm:actions-up" = "2.1.0"
 
 # The CLI only; Xcode itself is installed via the xcode:* tasks. macOS-only.
-"aqua:XcodesOrg/xcodes" = { version = "2.2.0", os = ["macos"] }
+"aqua:XcodesOrg/xcodes" = { version = "2.2.1", os = ["macos"] }
 
 [deps.git-lfs]
 auto = true
@@ -189,7 +189,7 @@ run = "scripts/mdb-spec-check.sh"
 
 [tasks.check]
 description = "Run all linting and formatting checks"
-run = "hk check --all"
+run = "hk check --all && mise lock --check"
 
 [tasks.fix]
 description = "Auto-fix formatting issues"
