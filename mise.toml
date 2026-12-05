@@ -1,5 +1,5 @@
 # https://mise.jdx.dev
-min_version = "2026.11.14"
+min_version = "2026.12.3"
 
 [settings]
 experimental = true
@@ -19,16 +19,16 @@ postinstall = ["hk install --mise"]
 
 [tools]
 "core:java" = "zulu-25.38.201.0"
-"aqua:dprint/dprint" = "0.65.0"
-"aqua:jdx/hk" = "2.14.0"
-"aqua:jdx/jactionlint" = "2.6.0"
+"aqua:dprint/dprint" = "0.66.1"
+"aqua:jdx/hk" = "2.15.0"
+"aqua:jdx/jactionlint" = "2.7.0"
 "core:python" = "3.15.2"
 "aqua:git-lfs/git-lfs" = "3.8.1"
+"npm:actions-up" = "2.1.0"
 
 # For tooling outside Gradle (also provides npm for the npm: backend below);
 # Kotlin/JS brings its own Node via Gradle.
-"core:node" = "26.13.1"
-"npm:actions-up" = "2.1.0"
+"core:node" = "26.14.0"
 
 # The CLI only; Xcode itself is installed via the xcode:* tasks. macOS-only.
 "aqua:XcodesOrg/xcodes" = { version = "2.2.1", os = ["macos"] }
