@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlinx-io = "0.9.3"
 kotlinx-kover = "0.9.11"
 kotlinx-datetime = "0.8.0"
