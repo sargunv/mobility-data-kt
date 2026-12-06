@@ -2,6 +2,7 @@ package dev.sargunv.mobilitydata.mdb.v1
 
 import io.ktor.http.URLBuilder
 import kotlin.jvm.JvmInline
+import kotlin.time.Instant
 
 /** Query parameters for `GET /v1/feeds`. */
 public data class FeedQuery(
@@ -294,10 +295,10 @@ public data class DatasetQuery(
   public val offset: Int? = null,
 
   /** Inclusive lower bound on `downloaded_at`. */
-  public val downloadedAfter: IsoDateTime? = null,
+  public val downloadedAfter: Instant? = null,
 
   /** Inclusive upper bound on `downloaded_at`. */
-  public val downloadedBefore: IsoDateTime? = null,
+  public val downloadedBefore: Instant? = null,
 )
 
 internal fun URLBuilder.appendDatasetQuery(query: DatasetQuery) {
@@ -323,10 +324,10 @@ internal fun URLBuilder.appendLicenseQuery(query: LicenseQuery) {
 /** Query parameters for `GET /v1/gtfs_feeds/{id}/availability`. */
 public data class AvailabilityQuery(
   /** Inclusive lower bound on `checked_at`. */
-  public val from: IsoDateTime? = null,
+  public val from: Instant? = null,
 
   /** Inclusive upper bound on `checked_at`. */
-  public val to: IsoDateTime? = null,
+  public val to: Instant? = null,
 
   /** Maximum number of checks to return. The catalog defaults to 100. */
   public val limit: Int? = null,
