@@ -18,22 +18,23 @@ class QueryEncodingTest {
   fun gtfsFeedQuerySendsBboxAndOfficial() = runTest {
     val seen = mutableMapOf<String, String>()
     val client = clientRecording(seen)
-    client
-      .getGtfsFeeds(
-        GtfsFeedQuery(
-          limit = 5,
-          isOfficial = true,
-          datasetBbox =
-            DatasetBboxFilter(
-              minimumLatitude = 33.5,
-              maximumLatitude = 34.5,
-              minimumLongitude = -119.0,
-              maximumLongitude = -118.0,
-            ),
-          boundingFilterMethod = BoundingFilterMethod.PartiallyEnclosed,
-        ),
-      )
-      .getOrThrow()
+    val _ =
+      client
+        .getGtfsFeeds(
+          GtfsFeedQuery(
+            limit = 5,
+            isOfficial = true,
+            datasetBbox =
+              DatasetBboxFilter(
+                minimumLatitude = 33.5,
+                maximumLatitude = 34.5,
+                minimumLongitude = -119.0,
+                maximumLongitude = -118.0,
+              ),
+            boundingFilterMethod = BoundingFilterMethod.PartiallyEnclosed,
+          ),
+        )
+        .getOrThrow()
     assertEquals("5", seen["limit"])
     assertEquals("true", seen["is_official"])
     // JS Double.toString() drops a trailing .0; compare the numbers, not the wire text.
@@ -49,14 +50,16 @@ class QueryEncodingTest {
   fun gtfsRtFeedQuerySendsEntityTypes() = runTest {
     val seen = mutableMapOf<String, String>()
     val client = clientRecording(seen)
-    client
-      .getGtfsRtFeeds(
-        GtfsRtFeedQuery(
-          entityTypes = listOf(RealtimeEntityType.VehiclePositions, RealtimeEntityType.TripUpdates),
-          isOfficial = true,
-        ),
-      )
-      .getOrThrow()
+    val _ =
+      client
+        .getGtfsRtFeeds(
+          GtfsRtFeedQuery(
+            entityTypes =
+              listOf(RealtimeEntityType.VehiclePositions, RealtimeEntityType.TripUpdates),
+            isOfficial = true,
+          ),
+        )
+        .getOrThrow()
     assertEquals("vp,tu", seen["entity_types"])
     assertEquals("true", seen["is_official"])
     assertNull(seen["system_id"])
@@ -68,7 +71,7 @@ class QueryEncodingTest {
   fun gbfsFeedQuerySendsSystemAndVersion() = runTest {
     val seen = mutableMapOf<String, String>()
     val client = clientRecording(seen)
-    client.getGbfsFeeds(GbfsFeedQuery(systemId = "system-1", version = "3.0")).getOrThrow()
+    val _ = client.getGbfsFeeds(GbfsFeedQuery(systemId = "system-1", version = "3.0")).getOrThrow()
     assertEquals("system-1", seen["system_id"])
     assertEquals("3.0", seen["version"])
     assertNull(seen["is_official"])
@@ -80,20 +83,21 @@ class QueryEncodingTest {
   fun searchFeedsQuerySendsCatalogFilters() = runTest {
     val seen = mutableMapOf<String, String>()
     val client = clientRecording(seen, """{"total":0,"results":[]}""")
-    client
-      .searchFeeds(
-        SearchFeedsQuery(
-          searchQuery = "dash",
-          dataType = listOf(FeedDataType.Gtfs, FeedDataType.GtfsRt),
-          hasSeal = true,
-          version = listOf("2.3", "3.0"),
-          feature = listOf("fares"),
-          licenseIds = listOf("0BSD", "MIT"),
-          licenseIsSpdx = true,
-          licenseTags = listOf("family:ODC"),
-        ),
-      )
-      .getOrThrow()
+    val _ =
+      client
+        .searchFeeds(
+          SearchFeedsQuery(
+            searchQuery = "dash",
+            dataType = listOf(FeedDataType.Gtfs, FeedDataType.GtfsRt),
+            hasSeal = true,
+            version = listOf("2.3", "3.0"),
+            feature = listOf("fares"),
+            licenseIds = listOf("0BSD", "MIT"),
+            licenseIsSpdx = true,
+            licenseTags = listOf("family:ODC"),
+          ),
+        )
+        .getOrThrow()
     assertEquals("dash", seen["search_query"])
     assertEquals("gtfs,gtfs_rt", seen["data_type"])
     assertEquals("true", seen["has_seal"])
@@ -111,12 +115,13 @@ class QueryEncodingTest {
     val client = clientRecording(seen)
     val after = Instant.parse("2023-07-10T22:06:00Z")
     val before = Instant.parse("2023-07-20T22:06:00Z")
-    client
-      .getGtfsFeedDatasets(
-        FeedId("mdb-10"),
-        DatasetQuery(latest = true, downloadedAfter = after, downloadedBefore = before),
-      )
-      .getOrThrow()
+    val _ =
+      client
+        .getGtfsFeedDatasets(
+          FeedId("mdb-10"),
+          DatasetQuery(latest = true, downloadedAfter = after, downloadedBefore = before),
+        )
+        .getOrThrow()
     assertEquals("true", seen["latest"])
     assertEquals(after.toString(), seen["downloaded_after"])
     assertEquals(before.toString(), seen["downloaded_before"])
@@ -129,12 +134,13 @@ class QueryEncodingTest {
     val client =
       clientRecording(seen, """{"feed_id":"mdb-10","total":0,"offset":0,"limit":10,"checks":[]}""")
     val from = Instant.parse("2026-04-01T00:00:00Z")
-    client
-      .getGtfsFeedAvailability(
-        FeedId("mdb-10"),
-        AvailabilityQuery(from = from, sort = AvailabilitySort.Asc),
-      )
-      .getOrThrow()
+    val _ =
+      client
+        .getGtfsFeedAvailability(
+          FeedId("mdb-10"),
+          AvailabilityQuery(from = from, sort = AvailabilitySort.Asc),
+        )
+        .getOrThrow()
     assertEquals(from.toString(), seen["from"])
     assertEquals("asc", seen["sort"])
     client.close()

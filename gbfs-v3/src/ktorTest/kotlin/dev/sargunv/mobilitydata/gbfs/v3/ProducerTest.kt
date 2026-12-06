@@ -44,14 +44,14 @@ class ProducerTest {
     val service = client.getServiceManifest("gbfs.json").getOrThrow().data
 
     context(service) {
-      client.getVersionManifest().getOrThrow()
-      client.getGeofencingZones().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getSystemInformation().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getVehicleStatus().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
+      val _ = client.getVersionManifest().getOrThrow()
+      val _ = client.getGeofencingZones().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getVehicleStatus().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
     }
   }
 
@@ -61,14 +61,14 @@ class ProducerTest {
     val service = client.getServiceManifest("gbfs.json").getOrThrow().data
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getVersionManifest().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getGeofencingZones().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getVehicleStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getVersionManifest().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getGeofencingZones().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getVehicleStatus().getOrThrow()
     }
   }
 
@@ -78,11 +78,11 @@ class ProducerTest {
     val service = client.getServiceManifest("gbfs.json").getOrThrow().data
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getGeofencingZones().getOrThrow()
-      client.getVehicleStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getGeofencingZones().getOrThrow()
+      val _ = client.getVehicleStatus().getOrThrow()
     }
   }
 
@@ -92,11 +92,11 @@ class ProducerTest {
     val service = client.getServiceManifest("gbfs.json").getOrThrow().data
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getVersionManifest().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getVersionManifest().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
     }
   }
 
@@ -106,16 +106,16 @@ class ProducerTest {
     val service = client.getServiceManifest("gbfs.json").getOrThrow().data
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getVersionManifest().getOrThrow()
-      client.getSystemRegions().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getSystemAlerts().getOrThrow()
-      client.getGeofencingZones().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getVehicleStatus().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getVersionManifest().getOrThrow()
+      val _ = client.getSystemRegions().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getSystemAlerts().getOrThrow()
+      val _ = client.getGeofencingZones().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getVehicleStatus().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
     }
   }
 
@@ -125,15 +125,15 @@ class ProducerTest {
     val service = client.getServiceManifest("gbfs.json").getOrThrow().data
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getVersionManifest().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getSystemAlerts().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getGeofencingZones().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getVehicleStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getVersionManifest().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getSystemAlerts().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getGeofencingZones().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getVehicleStatus().getOrThrow()
     }
   }
 
@@ -143,10 +143,10 @@ class ProducerTest {
     val service = client.getServiceManifest("gbfs.json").getOrThrow().data
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getGeofencingZones().getOrThrow()
-      client.getVehicleStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getGeofencingZones().getOrThrow()
+      val _ = client.getVehicleStatus().getOrThrow()
     }
   }
 }

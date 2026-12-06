@@ -129,8 +129,8 @@ class DatasetsTest {
       respond("[]", HttpStatusCode.OK, headersOf(HttpHeaders.ContentType, "application/json"))
     }
     val client = MdbV1Client(engine, CatalogAuth.Access("access-1"))
-    client.getFeeds(FeedQuery(limit = 10, offset = 0)).getOrThrow()
-    client.getFeeds(FeedQuery(limit = 10, offset = 10)).getOrThrow()
+    val _ = client.getFeeds(FeedQuery(limit = 10, offset = 0)).getOrThrow()
+    val _ = client.getFeeds(FeedQuery(limit = 10, offset = 10)).getOrThrow()
     assertEquals(listOf("0", "10"), offsets)
     client.close()
   }
