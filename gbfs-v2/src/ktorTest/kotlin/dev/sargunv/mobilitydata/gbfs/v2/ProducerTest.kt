@@ -46,14 +46,14 @@ class ProducerTest {
     val service = manifest.data.getService("en")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getSystemRegions().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getGeofencingZones().getOrThrow()
-      client.getVersionManifest().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getSystemRegions().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getGeofencingZones().getOrThrow()
+      val _ = client.getVersionManifest().getOrThrow()
     }
   }
 
@@ -65,15 +65,15 @@ class ProducerTest {
     val service = manifest.data.getService("en")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getVersionManifest().getOrThrow()
-      client.getSystemRegions().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getGeofencingZones().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getFreeBikeStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getVersionManifest().getOrThrow()
+      val _ = client.getSystemRegions().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getGeofencingZones().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getFreeBikeStatus().getOrThrow()
     }
   }
 
@@ -85,15 +85,15 @@ class ProducerTest {
     val service = manifest.data.getService("en")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getVersionManifest().getOrThrow()
-      client.getSystemRegions().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getSystemHours().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getFreeBikeStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getVersionManifest().getOrThrow()
+      val _ = client.getSystemRegions().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getSystemHours().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getFreeBikeStatus().getOrThrow()
     }
   }
 
@@ -105,14 +105,14 @@ class ProducerTest {
     val service = manifest.data.getService("no")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getSystemHours().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getGeofencingZones().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getFreeBikeStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getSystemHours().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getGeofencingZones().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getFreeBikeStatus().getOrThrow()
     }
   }
 
@@ -124,10 +124,10 @@ class ProducerTest {
     val service = manifest.data.getService("en")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getFreeBikeStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getFreeBikeStatus().getOrThrow()
 
       // INVALID: num_bikes_available is named num_vehicles_available
       // client.getStationStatus()
@@ -142,13 +142,13 @@ class ProducerTest {
     val service = manifest.data.getService("de")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getSystemAlerts().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getFreeBikeStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getSystemAlerts().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getFreeBikeStatus().getOrThrow()
     }
   }
 
@@ -160,16 +160,16 @@ class ProducerTest {
     val service = manifest.data.getService("en")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getFreeBikeStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getFreeBikeStatus().getOrThrow()
 
       // INVALID: station_id is int instead of string
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
 
       // INVALID: region_id is int instead of string
-      client.getSystemRegions().getOrThrow()
+      val _ = client.getSystemRegions().getOrThrow()
 
       // INVALID: rules should be array
       // client.getGeofencingZones()
@@ -184,14 +184,14 @@ class ProducerTest {
     val service = manifest.data.getService("de")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getSystemRegions().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getSystemHours().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getFreeBikeStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getSystemRegions().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getSystemHours().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getFreeBikeStatus().getOrThrow()
     }
   }
 
@@ -203,14 +203,14 @@ class ProducerTest {
     val service = manifest.data.getService("en")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getVersionManifest().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getGeofencingZones().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getFreeBikeStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getVersionManifest().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getGeofencingZones().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getFreeBikeStatus().getOrThrow()
     }
   }
 
@@ -222,12 +222,12 @@ class ProducerTest {
     val service = manifest.data.getService("en")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getVersionManifest().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getVehicleTypes().getOrThrow()
-      client.getGeofencingZones().getOrThrow()
-      client.getFreeBikeStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getVersionManifest().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getVehicleTypes().getOrThrow()
+      val _ = client.getGeofencingZones().getOrThrow()
+      val _ = client.getFreeBikeStatus().getOrThrow()
     }
   }
 }

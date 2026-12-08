@@ -47,11 +47,11 @@ class ProducerTest {
     val service = manifest.data.getService("en")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getSystemRegions().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getSystemRegions().getOrThrow()
     }
   }
 
@@ -62,10 +62,10 @@ class ProducerTest {
     val service = manifest.data.getService("en")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getVersionManifest().getOrThrow()
-      client.getSystemRegions().getOrThrow()
-      client.getFreeBikeStatus().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getVersionManifest().getOrThrow()
+      val _ = client.getSystemRegions().getOrThrow()
+      val _ = client.getFreeBikeStatus().getOrThrow()
     }
   }
 
@@ -81,10 +81,10 @@ class ProducerTest {
     )
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getSystemRegions().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getSystemRegions().getOrThrow()
 
       // INVALID: data is empty {}
       // client.getVersionManifest()
@@ -102,12 +102,12 @@ class ProducerTest {
     val service = manifest.data.getService("en")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getStationInformation().getOrThrow()
-      client.getStationStatus().getOrThrow()
-      client.getSystemHours().getOrThrow()
-      client.getSystemRegions().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
+      val _ = client.getStationStatus().getOrThrow()
+      val _ = client.getSystemHours().getOrThrow()
+      val _ = client.getSystemRegions().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
     }
   }
 
@@ -119,9 +119,9 @@ class ProducerTest {
     val service = manifest.data.getService("en")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getFreeBikeStatus().getOrThrow()
-      client.getSystemPricingPlans().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getFreeBikeStatus().getOrThrow()
+      val _ = client.getSystemPricingPlans().getOrThrow()
     }
   }
 
@@ -133,9 +133,9 @@ class ProducerTest {
     val service = manifest.data.getService("en")
 
     context(service) {
-      client.getSystemInformation().getOrThrow()
-      client.getFreeBikeStatus().getOrThrow()
-      client.getStationInformation().getOrThrow()
+      val _ = client.getSystemInformation().getOrThrow()
+      val _ = client.getFreeBikeStatus().getOrThrow()
+      val _ = client.getStationInformation().getOrThrow()
 
       // INVALID: num_bikes_available is named num_vehicles_available
       // client.getStationStatus()

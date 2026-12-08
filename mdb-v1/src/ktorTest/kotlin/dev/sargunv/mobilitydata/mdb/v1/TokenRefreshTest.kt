@@ -66,7 +66,7 @@ class TokenRefreshTest {
     }
 
     val client = MdbV1Client(engine, CatalogAuth.Access("access-1"))
-    client.getFeeds().getOrThrow()
+    val _ = client.getFeeds().getOrThrow()
 
     assertEquals(listOf("/v1/feeds"), paths)
     assertTrue(paths.none { it.contains("/v1/tokens/access") })
@@ -102,7 +102,7 @@ class TokenRefreshTest {
     }
 
     val client = MdbV1Client(engine, CatalogAuth.Refresh("refresh-1"))
-    client.getFeeds().getOrThrow()
+    val _ = client.getFeeds().getOrThrow()
     assertEquals(listOf("/v1/tokens/access", "/v1/feeds", "/v1/tokens/access", "/v1/feeds"), paths)
     client.close()
   }
@@ -130,8 +130,12 @@ class TokenRefreshTest {
 
     val client = MdbV1Client(engine, CatalogAuth.Refresh("refresh-1"))
     coroutineScope {
-      launch { client.getFeeds().getOrThrow() }
-      launch { client.getFeeds().getOrThrow() }
+      launch {
+        val _ = client.getFeeds().getOrThrow()
+      }
+      launch {
+        val _ = client.getFeeds().getOrThrow()
+      }
     }
     val tokenPosts = engine.requestHistory.count { it.url.fullPath.endsWith("/v1/tokens/access") }
     assertEquals(1, tokenPosts)
@@ -171,10 +175,14 @@ class TokenRefreshTest {
     }
 
     val client = MdbV1Client(engine, CatalogAuth.Refresh("refresh-1"))
-    client.getFeeds().getOrThrow()
+    val _ = client.getFeeds().getOrThrow()
     coroutineScope {
-      launch { client.getFeeds().getOrThrow() }
-      launch { client.getFeeds().getOrThrow() }
+      launch {
+        val _ = client.getFeeds().getOrThrow()
+      }
+      launch {
+        val _ = client.getFeeds().getOrThrow()
+      }
     }
     val tokenPosts = engine.requestHistory.count { it.url.fullPath.endsWith("/v1/tokens/access") }
     assertEquals(2, tokenPosts)
