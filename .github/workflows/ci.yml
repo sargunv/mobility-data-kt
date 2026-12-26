@@ -22,7 +22,7 @@ jobs:
       - uses: nschloe/action-cached-lfs-checkout@385a8ecc719e50b8c71af6ab01a624b486b7c3bc # v1.2.5
       - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
-          version: 2026.11.14
+          version: 2026.12.18
       - run: ./gradlew build
 
   build-docs:
@@ -36,7 +36,7 @@ jobs:
           persist-credentials: false
       - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
-          version: 2026.11.14
+          version: 2026.12.18
       - run: mise run build:docs
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
@@ -51,8 +51,8 @@ jobs:
           persist-credentials: false
       - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
-          version: 2026.11.14
-      - run: mise run check
+          version: 2026.12.18
+      - run: hk check --all --github-annotations && mise lock --check
 
   # Branch protection requires this job. always() still runs it after a needed
   # job fails; GitHub otherwise skips it and treats that skip as a passing check.
