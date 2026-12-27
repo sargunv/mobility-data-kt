@@ -17,7 +17,7 @@ kotlin {
   explicitApi()
   compilerOptions {
     freeCompilerArgs.add(
-      // Will be the default soon: https://youtrack.jetbrains.com/issue/KT-11914
+      // Default in Kotlin 2.6+: https://youtrack.jetbrains.com/issue/KT-11914
       "-Xconsistent-data-class-copy-visibility",
     )
   }
