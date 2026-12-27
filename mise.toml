@@ -21,7 +21,7 @@ postinstall = ["hk install --mise"]
 "core:java" = "zulu-25.38.201.0"
 "aqua:dprint/dprint" = "0.67.2"
 "aqua:jdx/hk" = "2.18.0"
-"aqua:jdx/jactionlint" = "2.7.2"
+"aqua:jdx/arbitre" = "3.1.0"
 "core:python" = "3.15.3"
 "aqua:git-lfs/git-lfs" = "3.8.1"
 

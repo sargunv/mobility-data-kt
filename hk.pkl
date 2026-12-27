@@ -11,7 +11,7 @@ steps {
   ["dprint"] = (Builtins.dprint) { exclude = List("sample-data") }
 
   // linters
-  ["jactionlint"] = Builtins.jactionlint
+  ["arbitre"] = Builtins.arbitre
 
   ["detekt"] {
     glob = List("**/src/commonMain/kotlin/**/*.kt")
