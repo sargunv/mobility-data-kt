@@ -2,7 +2,7 @@
 kotlin = "2.5.0"
 kotlinx-io = "0.9.3"
 kotlinx-kover = "0.9.11"
-kotlinx-datetime = "0.8.0"
+kotlinx-datetime = "0.9.1"
 kotlinx-datetime-zoneinfo = "2026c-spi.0.8.0"
 kotlinx-coroutines = "1.11.0"
 kotlinx-serialization = "1.13.0"
